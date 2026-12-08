@@ -1,0 +1,50 @@
+{
+  "project": "AutoSched",
+  "configuration": {
+    "seed": 117,
+    "population": 80,
+    "generations": 250,
+    "crossover_rate": 0.85,
+    "mutation_rate": 0.04,
+    "tournament_size": 3,
+    "elitism": 2
+  },
+  "result": {
+    "seed": 117,
+    "evaluations": 20080,
+    "runtime_seconds": 1.2448036998976022,
+    "initial": {
+      "hard": 15,
+      "soft": 35.9,
+      "cost": 15035.9,
+      "fitness": 6.650306911663974e-05,
+      "room_clashes": 4,
+      "lecturer_clashes": 1,
+      "group_clashes": 1,
+      "capacity_violations": 4,
+      "room_type_violations": 5,
+      "availability_violations": 0,
+      "late_classes": 3,
+      "overloaded_group_days": 1,
+      "overloaded_lecturer_days": 2,
+      "seat_waste": 17.9
+    },
+    "best": {
+      "hard": 0,
+      "soft": 8.5,
+      "cost": 8.5,
+      "fitness": 0.10526315789473684,
+      "room_clashes": 0,
+      "lecturer_clashes": 0,
+      "group_clashes": 0,
+      "capacity_violations": 0,
+      "room_type_violations": 0,
+      "availability_violations": 0,
+      "late_classes": 0,
+      "overloaded_group_days": 0,
+      "overloaded_lecturer_days": 0,
+      "seat_waste": 8.5
+    }
+  },
+  "search_space": 1441151880758558720000000000000000000
+}

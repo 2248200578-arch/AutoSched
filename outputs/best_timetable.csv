@@ -1,0 +1,20 @@
+﻿day,period,slot,course,title,group,lecturer,room,students,room_type
+Monday,09:00–11:00,0,CS303,Software Engineering,AI-3A,Dr Tan,R102,40,lecture
+Monday,11:00–13:00,1,BA102,Programming for Business,BA-2A,Dr Wong,L202,26,lab
+Monday,14:00–16:00,2,CS102,Programming I,AI-2A,Dr Tan,L202,28,lab
+Monday,14:00–16:00,2,CS203,Operating Systems,AI-2B,Dr Chen,R102,38,lecture
+Tuesday,09:00–11:00,4,GE102,Engineering Ethics,GE-1A,Dr Tan,R101,55,lecture
+Tuesday,09:00–11:00,4,ET102,Control Systems,ET-2A,Dr Chen,R102,35,lecture
+Tuesday,11:00–13:00,5,CS301,Machine Learning,AI-3A,Dr Lim,L201,30,lab
+Tuesday,11:00–13:00,5,BA103,Information Systems,BA-2A,Dr Chen,R102,44,lecture
+Tuesday,14:00–16:00,6,ET101,Embedded Systems,ET-2A,Dr Wong,L202,24,lab
+Wednesday,09:00–11:00,8,CS302,Computer Vision,AI-3A,Dr Chen,L201,30,lab
+Wednesday,09:00–11:00,8,MA201,Statistics,AI-2B,Dr Lim,R102,38,lecture
+Wednesday,11:00–13:00,9,MA101,Discrete Mathematics,AI-2A,Dr Lim,R102,42,lecture
+Thursday,11:00–13:00,13,GE101,Technical Communication,GE-1A,Dr Lim,R101,60,lecture
+Thursday,14:00–16:00,14,AI101,Introduction to AI,AI-2A,Dr Lim,R102,42,lecture
+Friday,09:00–11:00,16,CS103,Data Structures,AI-2A,Dr Tan,L202,28,lab
+Friday,09:00–11:00,16,BA101,Business Analytics,BA-2A,Dr Wong,R102,44,lecture
+Friday,11:00–13:00,17,CS201,Database Systems,AI-2B,Dr Tan,L201,30,lab
+Friday,14:00–16:00,18,ET103,Electronics Laboratory,ET-2A,Dr Wong,L202,24,lab
+Friday,14:00–16:00,18,CS202,Computer Networks,AI-2B,Dr Chen,R102,38,lecture
